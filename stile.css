@@ -1,0 +1,83 @@
+
+@font-face{font-family:Fraunces;src:url(/font/Fraunces.ttf);font-weight:100 900;font-display:swap}
+@font-face{font-family:Fraunces;src:url(/font/Fraunces-Italic.ttf);font-style:italic;font-weight:100 900;font-display:swap}
+@font-face{font-family:Montserrat;src:url(/font/Montserrat.ttf);font-weight:100 900;font-display:swap}
+@font-face{font-family:SourceSerif;src:url(/font/SourceSerif4.ttf);font-weight:200 900;font-display:swap}
+:root{--verde:#204D38;--terra:#C6562D;--sabbia:#DBC8AF;--crema:#F5F0EA;--ink:#2B2B2B;--grigio:#5f6b63;--riquadro:#EBE3DD}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--crema);color:var(--ink);font:17px/1.6 SourceSerif,Georgia,serif}
+a{color:var(--verde)}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px 48px}
+header.top{background:var(--verde);color:var(--crema)}
+header.top .wrap{padding:12px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header.top a{color:var(--crema);text-decoration:none;font:600 13px/1.3 Montserrat,Arial,sans-serif;letter-spacing:.04em}
+header.top .libro{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:16px;letter-spacing:0}
+header.top .libro i{color:#E8A47E;font-weight:500}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;color:var(--verde);line-height:1.15}
+h1{font-size:32px;font-weight:800;margin:22px 0 6px}
+h2{font-size:22px;font-weight:700;margin:30px 0 8px}
+h3{font-size:18px;margin:20px 0 6px}
+.etichetta{font:700 12px/1.3 Montserrat,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--terra);margin-top:22px}
+.foto{display:block;width:100%;height:auto;border-radius:6px;margin:16px 0 4px;box-shadow:0 4px 18px rgba(32,77,56,.15)}
+.didascalia{font:italic 13px/1.4 SourceSerif,Georgia,serif;color:var(--grigio)}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;font:500 14px/1.4 Montserrat,Arial,sans-serif;margin:10px 0 4px}
+.meta b{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--grigio);font-weight:700}
+.box{background:var(--riquadro);border-left:4px solid var(--verde);padding:12px 16px;border-radius:0 6px 6px 0;margin:16px 0}
+.box.terra{border-left-color:var(--terra)}
+ol.passi{padding-left:0;list-style:none;counter-reset:p}
+ol.passi li{counter-increment:p;position:relative;padding-left:44px;margin:0 0 14px}
+ol.passi li:before{content:counter(p);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--verde);color:var(--crema);font:700 15px/30px Montserrat,Arial,sans-serif;text-align:center}
+ol.passi .segnale{display:block;font-size:15px;color:var(--grigio)}
+ol.passi .segnale b{color:var(--terra)}
+table.valori{border-collapse:collapse;width:100%;max-width:420px;font:15px/1.4 Montserrat,Arial,sans-serif}
+table.valori td{padding:5px 4px;border-bottom:1px solid var(--sabbia)}
+table.valori td:last-child{text-align:right;font-weight:600}
+table.valori tr.sub td:first-child{padding-left:18px;color:var(--grigio)}
+.livello{font:700 13px/1.4 Montserrat,Arial,sans-serif;letter-spacing:.06em;color:var(--verde)}
+.livello .q{letter-spacing:1px}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:36px;font:600 14px/1.4 Montserrat,Arial,sans-serif}
+.nav a{text-decoration:none;background:#fff;border:1px solid var(--sabbia);padding:10px 14px;border-radius:6px;flex:1;text-align:center}
+.griglia{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+.griglia a{text-decoration:none;color:var(--ink);background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 2px 10px rgba(32,77,56,.1)}
+.griglia img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.scorri{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -18px;padding:0 18px}
+.scorri table.menu{min-width:640px}
+.scorri-nota{font:600 12px/1.3 Montserrat,Arial,sans-serif;color:var(--grigio);margin:4px 0}
+@media(min-width:700px){.scorri-nota{display:none}}
+.griglia span{display:block;padding:8px 10px 10px;font:600 13px/1.35 Montserrat,Arial,sans-serif}
+.griglia span em{display:block;font-style:normal;color:var(--terra);font-size:11px;letter-spacing:.1em}
+.kit{display:block;text-decoration:none;color:var(--ink);background:#fff;border-radius:8px;padding:16px 18px;margin:12px 0;box-shadow:0 2px 10px rgba(32,77,56,.1)}
+.kit strong{display:block;font:800 19px/1.25 Fraunces,Georgia,serif;color:var(--verde)}
+.btn{display:inline-block;background:var(--verde);color:var(--crema);font:700 14px/1 Montserrat,Arial,sans-serif;padding:12px 18px;border-radius:6px;text-decoration:none;border:0;cursor:pointer}
+footer{font:13px/1.5 Montserrat,Arial,sans-serif;color:var(--grigio);border-top:1px solid var(--sabbia);margin-top:40px;padding-top:14px}
+table.menu{width:100%;border-collapse:collapse;font:14px/1.35 Montserrat,Arial,sans-serif;background:#fff}
+table.menu th,table.menu td{border:1px solid var(--sabbia);padding:6px 7px;vertical-align:top;text-align:left}
+table.menu th{background:var(--verde);color:var(--crema);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+table.menu td:first-child{font-weight:700;color:var(--verde);white-space:nowrap}
+.spesa{columns:2 260px;column-gap:28px;font:14px/1.45 Montserrat,Arial,sans-serif}
+.spesa h4{font:700 12px/1.3 Montserrat,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--terra);margin:12px 0 4px;break-after:avoid}
+.spesa ul{list-style:none;padding:0;margin:0 0 6px;break-inside:avoid}
+.spesa li:before{content:"☐ ";color:var(--verde)}
+.scala{display:flex;gap:4px;flex-wrap:wrap;font:600 12px/1 Montserrat,Arial,sans-serif;margin:4px 0 10px}
+.scala span{width:26px;height:26px;border:1.5px solid var(--verde);border-radius:50%;display:inline-flex;align-items:center;justify-content:center}
+.righe{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;margin:4px 0 14px}
+.righe div{font:700 11px/1.3 Montserrat,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--grigio);border-bottom:1px solid #9aa59e;height:44px;padding-top:2px}
+table.somma{width:100%;border-collapse:collapse;font:13px/1.3 Montserrat,Arial,sans-serif;background:#fff}
+table.somma th,table.somma td{border:1px solid #9aa59e;padding:6px;height:34px;text-align:left}
+table.somma th{background:var(--riquadro);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+.solo-stampa{display:none}
+@media print{
+  @page{size:A4;margin:14mm}
+  body{background:#fff;font-size:11.5pt}
+  header.top,.nav,.no-stampa,footer .no-stampa{display:none!important}
+  .solo-stampa{display:block}
+  .wrap{max-width:none;padding:0}
+  .pagina{break-after:page}
+  .pagina:last-of-type{break-after:auto}
+  h1{font-size:22pt;margin-top:0}
+  table.menu{font-size:9.5pt}
+  .scorri{overflow:visible;margin:0;padding:0}
+  .scorri table.menu,.scorri table.somma{min-width:0!important}
+  a{color:var(--ink);text-decoration:none}
+}
